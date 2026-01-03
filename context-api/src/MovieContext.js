@@ -1,4 +1,4 @@
-import React, { useState, createContext } from "react";
+import React, { useState, createContext,useContext } from "react";
 
 export const MovieContext = createContext();
 
@@ -32,3 +32,6 @@ export const MovieProvider = (props) => {
     </MovieContext.Provider>
   );
 };
+
+
+const useMovieContext = ()=>{ useContext(MovieContext)}

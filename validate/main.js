@@ -46,8 +46,10 @@ pop.addEventListener("click", () => {
   btn.style.display = "block";
   document.querySelector("#alert-message").innerText = "";
 });
+// close event listner
 close.addEventListener("click", () => {
   pop.style.display = "none";
   btn.style.display = "block";
   document.querySelector("#alert-message").innerText = "";
 });
+
